@@ -17,7 +17,7 @@ import {
   useToast,
 } from '@sanity/ui'
 import {LexoRank} from 'lexorank'
-import {useCallback, useMemo, useState} from 'react'
+import {CSSProperties, useCallback, useMemo, useState} from 'react'
 import {Tool, useCurrentUser} from 'sanity'
 import {Feedback} from 'sanity-plugin-utils'
 
@@ -343,6 +343,7 @@ export default function WorkflowTool(props: WorkflowToolProps) {
         <div
           {...provided.draggableProps}
           {...provided.dragHandleProps}
+          style={provided.draggableProps.style as CSSProperties}
           ref={provided.innerRef}
         >
           {item ? (

@@ -1,5 +1,5 @@
 import {PropsWithChildren} from 'react'
-import styled, {css} from 'styled-components'
+import {css, styled} from 'styled-components'
 import {Card, Grid} from '@sanity/ui'
 import {motion, AnimatePresence} from 'framer-motion'
 
